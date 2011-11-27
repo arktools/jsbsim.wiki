@@ -40,8 +40,7 @@ This starts JSBSim, initializes the easystar aircraft. Trims it, linearizes it, 
 ### The Data Output XML File
 Located here: `data_output/flightgear.xml`
 
-`<?xml version="1.0"?>`
-
-`<output name="localhost" type="FLIGHTGEAR" port="6001" protocol="udp" rate="100">`
+```<?xml version="1.0"?>
+<output name="localhost" type="FLIGHTGEAR" port="6001" protocol="udp" rate="100">```
 
 The port specifications can be modified in this file. The UDP packets use the internal flightgear fdm format.
