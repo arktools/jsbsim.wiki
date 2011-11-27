@@ -39,4 +39,5 @@ This starts JSBSim, initializes the easystar aircraft. Trims it, linearizes it, 
 
 ### The Data Output XML File
 `<?xml version="1.0"?>
+
 <output name="localhost" type="FLIGHTGEAR" port="6001" protocol="udp" rate="100">`
