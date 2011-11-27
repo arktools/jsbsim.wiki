@@ -15,9 +15,9 @@
 'sudo apt-get install flightgear'
 
 ### Start FlightGear in External FDM Mode
-'cd ..' 
+`cd ..`
 You should now be in the jsbsim root folder.
-'./fgrunExt.sh localhost 1 c172p'
+`./fgrunExt.sh localhost 1 c172p`
 This starts FlightGear ready for external data packets from jsbsim using a c172p model.
 
 ### Start JSBSim
