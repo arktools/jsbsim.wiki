@@ -14,7 +14,9 @@ Using apt-get.
 
 ### Build the code.
 `cd jsbsim`
+
 `mkdir build`
+
 `cd build`
 `cmake ..`
 
