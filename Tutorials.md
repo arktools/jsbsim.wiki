@@ -4,8 +4,7 @@
 
 ### Install git
 
-From the web.
-[git](http://git-scm.com/download)
+From the web: [git](http://git-scm.com/download)
 
 Using apt-get.
 `apt-get install git-core`
