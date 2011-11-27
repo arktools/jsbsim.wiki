@@ -38,5 +38,5 @@ This starts FlightGear ready for external data packets from jsbsim using a c172p
 This starts JSBSim, initializes the easystar aircraft. Trims it, linearizes it, and simulates a steady turn for 100 seconds. The output is sent to the UDP port 6001 at 100 Hz.
 
 ### The Data Output XML File
-'<?xml version="1.0"?>'
-'<output name="localhost" type="FLIGHTGEAR" port="6001" protocol="udp" rate="100">'
+`<?xml version="1.0"?>
+<output name="localhost" type="FLIGHTGEAR" port="6001" protocol="udp" rate="100">`
