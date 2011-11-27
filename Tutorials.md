@@ -29,7 +29,7 @@ You should now be in the jsbsim root folder.
 
 `./fgrunExt.sh localhost 1 c172p`
 
-This starts FlightGear ready for external data packets from jsbsim using a c172p model.
+This starts FlightGear ready for external data packets from jsbsim using a c172p model. It is listening for UDP packets on port localhost:6001.
 
 ### Start JSBSim
 
