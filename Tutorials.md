@@ -6,10 +6,10 @@
 `git@github.com:jgoppert/jsbsim.git`
 
 ### Build the code.
-'cd jsbsim
-mkdir build
-cd build
-cmake ..'
+`cd jsbsim`
+`mkdir build`
+`cd build`
+`cmake ..`
 
 ### Install FlightGear.
 'sudo apt-get install flightgear'
