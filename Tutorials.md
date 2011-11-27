@@ -2,8 +2,16 @@
 
 ## JSBSim Scripting Tutorial/ Interface with FlightGear
 
+### Install git
+
+From the web.
+[git](http://git-scm.com/download)
+
+Using apt-get.
+`apt-get install git-core`
+
 ### Grab the code.
-`git@github.com:jgoppert/jsbsim.git`
+`git clone git://github.com/jgoppert/jsbsim.git`
 
 ### Build the code.
 `cd jsbsim`
