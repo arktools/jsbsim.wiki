@@ -1,4 +1,6 @@
-# JSBSim Scripting Tutorial/ Interface with FlightGear
+#Tutorials
+
+## JSBSim Scripting Tutorial/ Interface with FlightGear
 
 ### Grab the code.
 `git@github.com:jgoppert/jsbsim.git`
