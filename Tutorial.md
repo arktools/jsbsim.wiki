@@ -1,16 +1,18 @@
-# Grab the code.
+# JSBSim Scripting Tutorial/ Interface with FlightGear
+
+## Grab the code.
 `git@github.com:jgoppert/jsbsim.git`
 
-# Build the code.
+## Build the code.
 'cd jsbsim
 mkdir build
 cd build
 cmake ..'
 
-# Install FlightGear.
+## Install FlightGear.
 'sudo apt-get install flightgear'
 
-# Start FlightGear using script for external fdm mode
+## Start FlightGear using script for external fdm mode
 'cd ..' 
 You should now be in the jsbsim root folder.
 './fgrunExt.sh localhost 1 c172p'
