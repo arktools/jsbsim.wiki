@@ -7,7 +7,9 @@
 From the web: [git](http://git-scm.com/download)
 
 Using apt-get.
-`apt-get install git-core`
+```shell
+apt-get install git-core
+```
 
 ### Grab the code.
 `git clone git://github.com/jgoppert/jsbsim.git`
