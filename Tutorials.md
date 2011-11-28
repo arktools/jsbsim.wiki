@@ -43,7 +43,7 @@ This starts FlightGear ready for external data packets from jsbsim using a c172p
 ### Start JSBSim
 
 ```shell
-./build/bin/JSBSim --script=scripts/easystar_cruise_steady_turn.xml --logdirectivefile=data_output/flightgear.xml
+./build/bin/JSBSim --realtime --script=scripts/easystar_cruise_steady_turn_simplex.xml --logdirectivefile=data_output/flightgear.xml
 ```
 
 This starts JSBSim, initializes the easystar aircraft. Trims it, linearizes it, and simulates a steady turn for 100 seconds. The output is sent to the UDP port 6001 at 100 Hz.
