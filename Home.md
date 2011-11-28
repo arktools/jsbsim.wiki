@@ -1,1 +1,1 @@
-[Tutorials](Tutorials)
+[Tutorials](wiki/Tutorials)
