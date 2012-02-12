@@ -7,11 +7,12 @@
     mkdir -P ~/home/Projects && cd ~/home/Projects
     git clone git://github.com/jgoppert/jsbsim.git
     cd jsbsim
-    cd build && cmake ..
+    mkdir -P build-linux
+    cd build-linux && cmake ..
 
 ## Create a binary package
 This step will create a binary debian package that you can install on your system.
-    cd build && cpack
+    cd ~/src/Projects/jsbsim/build-linux && cpack
 
 #Cross-compiling for windows:
 
@@ -30,4 +31,9 @@ In the file ~/.profile you should create an alias for cmake-mingw
     mkdir -P ~/home/Projects && cd ~/home/Projects
     git clone git://github.com/jgoppert/jsbsim.git
     cd jsbsim
+    mkdir -P build-mingw
     cd build && cmake ..
+
+## Create a windows installer
+This step will create a nullsoft installer that you can use to install jsbsim on your system.
+    cd ~/src/Projects/jsbsim/build-mingw && cpack
