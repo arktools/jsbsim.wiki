@@ -25,6 +25,15 @@ This will take around 10 hours to complete so do it overnight.
     hg clone http://hg.savannah.nongnu.org/hgweb/mingw-cross-env
     cd mingw-cross-env && make install
 
+### Run ranlib over all libs
+Some libraries may fail to link correctly. To prevent this rerun ranlib over all the static libraries. 
+    #!/bin/bash
+    for file in $(find ./usr/i686-pc-mingw32/lib -regex ".+\.a")
+    do
+        echo fixing $file
+        ./user/bin/i686-pc-ming32-ranlib $file
+    done
+
 ### Setup path for cmake-mingw
 In the file ~/.profile you should create an alias for cmake-mingw
     alias cmake-mingw=cmake -DCMAKE_TOOLCHAIN_FILE=~/home/Projects/mingw-cross-env/usr/i686-pc-mingw32/share/cmake/mingw-cross-env-conf.cmake
