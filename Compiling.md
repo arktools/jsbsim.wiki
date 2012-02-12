@@ -26,6 +26,7 @@ This step will create a binary debian package that you can install on your syste
 ### Install mingw cross env: 
 This will take around 10 hours to complete so do it overnight.
 
+    sudo apt-get install mercurial
     mkdir -P ~/home/Projects && cd ~/home/Projects
     http://mingw-cross-env.nongnu.org/
     hg clone http://hg.savannah.nongnu.org/hgweb/mingw-cross-env
