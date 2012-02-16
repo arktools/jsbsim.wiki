@@ -1,12 +1,11 @@
-
-# Windows
+## Windows
 
 [[images/jsbsim-nsis.png|width=500px]]
 
-# Debian/ Ubuntu Linux
+## Debian/ Ubuntu Linux
 
 [[images/jsbsim-deb.png|width=500px]]
 
-# Generic Linux
+## Generic Linux
 
 [[images/jsbsim-tarbarll.png|width=500px]]
