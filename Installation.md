@@ -11,3 +11,5 @@
 ## Generic Linux
 
 [[images/jsbsim-tarbarll.png|width=500px]]
+
+# Installation
