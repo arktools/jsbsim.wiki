@@ -1,4 +1,4 @@
-# JSBSim branch with simplex based trimming/ state-space linearization
+# JSBSim simplex trim/ state-space branch
 
 ## Description/ Goals/ Motivation
 This branch of JSBSim is working on developing tools for control systems engineers to rapidly design autopilots for aircraft and other vehicles. By understanding the linear dynamics of vehicles at various trim conditions control systems can be easily developed.
