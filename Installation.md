@@ -1,4 +1,4 @@
-# Installation
+# Installation Packages
 
 ## Windows
 [[images/jsbsim-nsis.png|width=500px]]
