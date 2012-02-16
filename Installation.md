@@ -1,3 +1,5 @@
+# Installation
+
 ## Windows
 
 [[images/jsbsim-nsis.png|width=500px]]
