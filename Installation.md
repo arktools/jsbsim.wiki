@@ -12,7 +12,7 @@ Or on the jsbsim github homepage:
 [[images/jsbsim-nsis.png|width=400px]]
 
 ## Mac
-[[images/jsbsim-dmg-pkg.png|width=400px]]
+[[images/jsbsim-app.png|width=191px]]
 
 ### Pkg installer ###
 
