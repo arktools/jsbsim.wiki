@@ -25,7 +25,7 @@ This includes both the command line version and the GUI.
 5. To run the command line version, open Terminal and type `jsbsim-cmd`. 
 6. If this doesn't work, add `/usr/local/` to your Path environmental variable. 
 7. To run the GUI version, go to /Applications and double click jsbsim-gui.app. You may drag it to the Dock if you prefer. 
-8. Known issues: The GUI file browser does not work properly, so changing aircraft may require manually changing the names. Also, trim states are saved to /Applications. 
+8. Known issues: Trim states are saved by default to /Applications. This can be changed under Output > Output Path. 
 
 ## Debian/ Ubuntu Linux
 [[images/jsbsim-deb.png|width=400px]]
