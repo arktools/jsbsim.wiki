@@ -12,27 +12,18 @@ https://github.com/jgoppert/jsbsim/downloads
 ## Mac
 [[images/jsbsim-dmg-pkg.png|width=400px]]
 
-### App bundle ###
-
-This version allows a user to open the JSBSim GUI from the Applications directory. It is the only option if a user does not have administrator access. 
-
-1. Download the OSX .dmg. 
-2. Mount the .dmg by double clicking. A window should open automatically. 
-3. In the .dmg window, drag and drop "jsbsim.app" onto the Applications alias. 
-4. Open jsbsim.app from Applications by double clicking. Drag it to the dock if you prefer. 
-5. Known issue: the aircraft data cannot be accessed via the file browser `...`
-To use an aircraft other than the F16, paths must be manually modified. 
-
 ### Pkg installer ###
 
-This version installs to /usr/local/ and is accessible via command line. It most likely requires administrator access to install. 
+This includes both the command line version and the GUI. 
 
 1. Download the Darwin .dmg. 
 2. Mount the .dmg by double clicking. A window should open automatically. 
-3. In the .dmg window, double click to open the .pkg.
+3. In the .dmg window, double click to open the .mpkg.
 4. Click "Continue", "Agree", and "Install" as necessary to install the software. Administrator rights are required to install this software. 
-5. To run the software, open Terminal and type `JSBSimGui`. 
+5. To run the command line version, open Terminal and type `jsbsim-cmd`. 
 6. If this doesn't work, add `/usr/local/` to your Path environmental variable. 
+7. To run the GUI version, go to /Applications and double click jsbsim-gui.app. You may drag it to the Dock if you prefer. 
+8. Known issues: The GUI file browser does not work properly, so changing aircraft may require manually changing the names. Also, trim states are saved to /Applications. 
 
 ## Debian/ Ubuntu Linux
 [[images/jsbsim-deb.png|width=400px]]
