@@ -29,6 +29,7 @@ This includes both the command line version and the GUI.
 
 ### Using the software ###
 * To run the **GUI** version, go to /Applications and double click `jsbsim-gui.app`. You may drag it to the Dock if you prefer. 
+    * The **GUI** requires QT. 
     * Known issues: Trim states are saved by default to /Applications. This can be changed under Output > Output Path. 
 * To run the **command line** version, open Terminal and type `jsbsim-cmd`. 
     * If this doesn't work, add `/usr/local/` to your Path environmental variable. 
