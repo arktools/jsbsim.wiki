@@ -1,15 +1,15 @@
-GUI Instructions
-# Selecting an Aircraft
+# GUI Instructions
+## Selecting an Aircraft
 
 
-# Selecting Trim Conditions
+## Selecting Trim Conditions
 
-# Initial Guess
+## Initial Guess
 
-# Output
+## Output
 
-## OpenSceneGraph Visualization
+### OpenSceneGraph Visualization
 
-## FlightGear Socket
+### FlightGear Socket
 
-## Saving Linearization and Trim Files
+### Saving Linearization and Trim Files
