@@ -4,10 +4,10 @@ The purpose of the JSBSim Trimming and Linearization GUI is to provided trim con
 
 ## Selecting an Aircraft
 First you must select the aircraft which you with to evaluate. 
-* The aircraft path is the main folder for the aircraft you wish to evaluate: e.g. (INSTALL_ROOT/share/jsbsim/aircraft/f16)
-* The aircraft name is the name of the aircraft you wish to select. Sometimes there are more than one in each aircraft folder (e.g. f16)
-* Select the engine folder. If the engine for the aircraft is located in the main JSBSim directory (INSTALL_ROOT/share/jsbsim/engine) select that folder. It is also possible that the aircraft can use an engine located in its aircraft directory e.g. (INSTALL_ROOT/share/jsbsim/aircraft/f16/engine).
-* Select the systems folder. If the systems for the aircraft are located in the main JSBSim directory (INSTALL_ROOT/share/jsbsim/systems) select that folder. It is also possible that the aircraft can use an systems located in its aircraft directory e.g. (INSTALL_ROOT/share/jsbsim/aircraft/f16/systems). 
+ * The aircraft path is the main folder for the aircraft you wish to evaluate: e.g. (INSTALL_ROOT/share/jsbsim/aircraft/f16)
+ * The aircraft name is the name of the aircraft you wish to select. Sometimes there are more than one in each aircraft folder (e.g. f16)
+ * Select the engine folder. If the engine for the aircraft is located in the main JSBSim directory (INSTALL_ROOT/share/jsbsim/engine) select that folder. It is also possible that the aircraft can use an engine located in its aircraft directory e.g. (INSTALL_ROOT/share/jsbsim/aircraft/f16/engine).
+ * Select the systems folder. If the systems for the aircraft are located in the main JSBSim directory (INSTALL_ROOT/share/jsbsim/systems) select that folder. It is also possible that the aircraft can use an systems located in its aircraft directory e.g. (INSTALL_ROOT/share/jsbsim/aircraft/f16/systems). 
 
 ## Selecting Trim Conditions
 The trim conditions are the state at which you wish to trim the vehicle. You can set the velocity/ altitude, flight path angle to whatever you wish. If you set the yaw rate, you will instruct the aircraft to trim for a coordinated turn.
