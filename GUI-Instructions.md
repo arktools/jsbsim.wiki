@@ -1,6 +1,6 @@
 # GUI Instructions
-## Selecting an Aircraft
 
+## Selecting an Aircraft
 
 ## Selecting Trim Conditions
 
