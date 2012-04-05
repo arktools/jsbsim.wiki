@@ -41,11 +41,15 @@ Some libraries may fail to link correctly. To prevent this rerun ranlib over all
         ./user/bin/i686-pc-ming32-ranlib $file
     done
 
-### Setup path for cmake-mingw
+### Setup paths
 
 In the file ~/.profile you should create an alias for cmake-mingw
 
     alias cmake-mingw=cmake -DCMAKE_TOOLCHAIN_FILE=~/home/Projects/mingw-cross-env/usr/i686-pc-mingw32/share/cmake/mingw-cross-env-conf.cmake
+
+In the file ~/.profile you should also add the cross-compiler to the path so autotools projects can find it.
+
+    PATH="~/home/Projects/mingw-cross-env/usr/bin:$PATH"
 
 ### Download and compile the code
 
