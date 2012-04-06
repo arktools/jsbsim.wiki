@@ -1,3 +1,5 @@
+[[Linux]]
+
 ## Linux
 
 ### Get packages
