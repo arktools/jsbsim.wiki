@@ -19,7 +19,7 @@ This step will create a binary debian package that you can install on your syste
 
     cd ~/src/Projects/jsbsim/build-linux && cpack
 
-##Cross-compiling for windows:
+## MinGW Cross-Compile on Linux
 
 ### Install mingw cross env: 
 This will take around 10 hours to complete so do it overnight.
