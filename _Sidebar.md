@@ -6,7 +6,7 @@
  * [[Mac OSX | Install Mac OSX]]
 * [[Tutorials]]
  * [[Trim/Lin. Gui | Tutorials Trimming/Linearization GUI]]
- * [[FlightGear Output Scripting | Tutorials FlightGear Output Scripting]]
+ * [[FlightGear Output | Tutorials FlightGear Output Scripting]]
 * [[Compiling]]
  * [[Linux | Compiling Linux]]
  * [[Windows | Compiling Windows]]
