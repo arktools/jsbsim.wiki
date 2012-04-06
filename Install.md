@@ -1,5 +1,3 @@
-[[Home]]
-
 Installation Packages Exists for the Following Operating Systems
 
  * [[Linux | Install Linux]]
