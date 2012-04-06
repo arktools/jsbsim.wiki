@@ -1,6 +1,4 @@
-## MinGW Cross-Compile on Linux
-
-### Install mingw cross env: 
+## Install mingw cross env: 
 This will take around 10 hours to complete so do it overnight.
 
     sudo apt-get install mercurial
@@ -9,7 +7,7 @@ This will take around 10 hours to complete so do it overnight.
     hg clone http://hg.savannah.nongnu.org/hgweb/mingw-cross-env
     cd mingw-cross-env && make install
 
-### Run ranlib over all libs
+## Run ranlib over all libs
 Some libraries may fail to link correctly. To prevent this rerun ranlib over all the static libraries.
  
     for file in $(find ./usr/i686-pc-mingw32/lib -regex ".+\.a")
@@ -18,7 +16,7 @@ Some libraries may fail to link correctly. To prevent this rerun ranlib over all
         ./user/bin/i686-pc-ming32-ranlib $file
     done
 
-### Setup paths
+## Setup paths
 
 In the file ~/.profile you should create an alias for cmake-mingw
 
@@ -28,7 +26,7 @@ In the file ~/.profile you should also add the cross-compiler to the path so aut
 
     PATH="~/home/Projects/mingw-cross-env/usr/bin:$PATH"
 
-### Download and compile the code
+## Download and compile the code
 
     mkdir -P ~/home/Projects && cd ~/home/Projects
     git clone git://github.com/jgoppert/jsbsim.git
@@ -38,7 +36,7 @@ In the file ~/.profile you should also add the cross-compiler to the path so aut
 
 The -DWITH_GUI option enables the trimming gui and can be disabled if necessary by not specifying the option or setting it to "n" instead of "y".
 
-### Create a windows installer
+## Create a windows installer
 
 This step will create a nullsoft installer that you can use to install jsbsim on your system.
 
