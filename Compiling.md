@@ -1,6 +1,4 @@
-# Compiling
-
-# Linux
+## Linux
 
 ### Get packages
 
