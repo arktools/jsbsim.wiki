@@ -6,10 +6,11 @@ http://www.macports.org/
 
     vi /opt/local/etc/macports/macports.conf
 
-Set universal architectures:
+Set universal architectures and the binary path for builds. The universal architectures lets us compile universal binaries supporting all mac platforms. The binpath tells macports to use the tools like gcc built by macports in preference to the ones found in /usr/bin :
 
 ``` shell
 universal_arches = i386 ppc x86_64
+binpath = /opt/local/bin:/opt/local/sbin:/bin:/sbin:/usr/bin:/usr/sbin
 ```
 
 ## Install dependencies
