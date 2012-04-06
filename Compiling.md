@@ -1,6 +1,4 @@
-[[Linux]]
-
-## Linux
+# Linux
 
 ### Get packages
 
@@ -67,7 +65,7 @@ This step will create a nullsoft installer that you can use to install jsbsim on
 
     cd ~/src/Projects/jsbsim/build-mingw && cpack
 
-## Mac OSX
+# Mac OSX
 
 ### Install macports
 
