@@ -8,7 +8,9 @@ http://www.macports.org/
 
 Set universal architectures:
 
-   universal_arches = i386 ppc x86_64
+``` shell
+universal_arches = i386 ppc x86_64
+```
 
 ## Install dependencies
 
