@@ -1,5 +1,3 @@
-# Compiling JSBSim
-
 ## Compiling for linux:
 
 ### Get packages
