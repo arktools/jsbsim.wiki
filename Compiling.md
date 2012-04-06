@@ -1,3 +1,7 @@
+## Supported Operating Systems
+
+[[Linux]]
+
 ## Linux
 
 ### Get packages
