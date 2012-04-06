@@ -1,4 +1,4 @@
-[[Linux]]
+[[Linux | Compiling Linux]]
 
 ## Linux
 
