@@ -5,7 +5,7 @@
  * [[MinGW | Install MinGW]]
  * [[Mac OSX | Install Mac OSX]]
 * [[Tutorials]]
- * ([[GUI]]
+ * [[GUI]]
 * [[Compiling]]
  * [[Linux | Compiling Linux]]
  * [[Windows | Compiling Windows]]
