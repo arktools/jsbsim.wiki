@@ -1,12 +1,12 @@
-[[Home]]
+* [[Home]]
 
-[[Compiling]]
+* [[Compiling]]
 
  * [[Linux | Compiling Linux]]
  * [[Linux | Compiling Linux]]
 
-[[GUI]]
+* ([[GUI]]
 
-[[Install]]
+* [[Install]]
 
-[[Tutorials]]
+* [[Tutorials]]
