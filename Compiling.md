@@ -1,4 +1,4 @@
-## Compiling for linux:
+## Linux
 
 ### Get packages
 
@@ -65,13 +65,13 @@ This step will create a nullsoft installer that you can use to install jsbsim on
 
     cd ~/src/Projects/jsbsim/build-mingw && cpack
 
-## Compiling for MacOSX:
+## Mac OSX
 
-## Install macports
+### Install macports
 
 http://www.macports.org/
 
-## Edit macports config 
+### Edit macports config 
 
     vi /opt/local/etc/macports/macports.conf
 
@@ -81,7 +81,7 @@ Set universal architectures:
 
 
 
-## Install dependencies
+### Install dependencies
 
 Grab a newer gcc compiler first:
 
