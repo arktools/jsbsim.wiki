@@ -2,7 +2,6 @@
 * [[Install]]
  * [[Linux | Install Linux]]
  * [[Windows | Install Windows]]
- * [[MinGW | Install MinGW]]
  * [[Mac OSX | Install Mac OSX]]
 * [[Tutorials]]
  * [[Trim/Lin. Gui | Tutorial Trimming/Linearization GUI]]
