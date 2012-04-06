@@ -66,3 +66,30 @@ The -DWITH_GUI option enables the trimming gui and can be disabled if necessary 
 This step will create a nullsoft installer that you can use to install jsbsim on your system.
 
     cd ~/src/Projects/jsbsim/build-mingw && cpack
+
+## Compiling for MacOSX:
+
+## Install macports
+
+http://www.macports.org/
+
+## Edit macports config 
+
+    vi /opt/local/etc/macports/macports.conf
+
+Set universal architectures:
+
+   universal_arches = i386 ppc x86_64
+
+
+
+## Install dependencies
+
+Grab a newer gcc compiler first:
+
+   sudo port install gcc44 +universal
+
+Then install dependencies:
+
+   sudo port install OpenSceneGraph-devel +universal
+   sudo port install qt4-mac-devel +universal
