@@ -1,8 +1,7 @@
 ## Start FlightGear in External FDM Mode
-```shell
-cd ..
-```
+
 You should be in the jsbsim root folder.
+
 ```shell
 ./scripts/fgrunExt.sh c172p
 ```
@@ -19,6 +18,7 @@ This starts JSBSim, initializes the easystar aircraft. Trims it, linearizes it, 
 
 ## The Data Output XML File
 Located here: `data_output/flightgear.xml`
+
 ```xml
 <?xml version="1.0"?>
 <output name="localhost" type="FLIGHTGEAR" port="6001" protocol="udp" rate="100">
