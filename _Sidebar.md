@@ -5,7 +5,7 @@
  * [[MinGW | Install MinGW]]
  * [[Mac OSX | Install Mac OSX]]
 * [[Tutorials]]
- * [[Trim/Lin. Gui | Tutorials Trimming/Linearization GUI]]
+ * [[Trim/Lin. Gui | Tutorial Trimming/Linearization GUI]]
  * [[FlightGear Scripting | Tutorial Scripted FlightGear Interface]]
 * [[Compiling]]
  * [[Linux | Compiling Linux]]
