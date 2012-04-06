@@ -1,5 +1,3 @@
-## Supported Operating Systems
-
 [[Linux]]
 
 ## Linux
