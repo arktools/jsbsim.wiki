@@ -1,5 +1,3 @@
-# GUI Instructions
-
 The purpose of the JSBSim Trimming and Linearization GUI is to provide trim conditions and linear models for various aircraft modeled in JSBSim. The trim conditions can be used to evaluate aircraft performance and determine the aircraft's flight envelope. The linearization of the aircraft dynamics can be used to design control systems.
 
 ## Selecting an Aircraft
