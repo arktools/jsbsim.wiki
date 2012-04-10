@@ -21,5 +21,6 @@ Grab a newer gcc compiler first:
 
 Then install dependencies:
 
-    sudo port install OpenSceneGraph-devel +universal
     sudo port install qt4-mac-devel +universal
+
+Download and install the latest openscenegraph from source, build statically.
