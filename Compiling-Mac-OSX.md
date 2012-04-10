@@ -17,9 +17,9 @@ binpath = /opt/local/bin:/opt/local/sbin:/bin:/sbin:/usr/bin:/usr/sbin
 
 Grab a newer gcc compiler first:
 
-   sudo port install gcc44 +universal
+    sudo port install gcc44 +universal
 
 Then install dependencies:
 
-   sudo port install OpenSceneGraph-devel +universal
-   sudo port install qt4-mac-devel +universal
+    sudo port install OpenSceneGraph-devel +universal
+    sudo port install qt4-mac-devel +universal
