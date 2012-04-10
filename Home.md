@@ -3,6 +3,9 @@
 * [[Tutorials]] : See the tutorials for examples of use.
 * [[Compiling]] : If a package for your operating systems doesn't exist, or you want to modify the program, see the compilation instructions.
 
+## News
+4/9/12 : Mac Universal binary built, now supports ppc!
+
 ## Description/ Goals/ Motivation
 This branch of JSBSim is working on developing tools for control systems engineers to rapidly design autopilots for aircraft and other vehicles. By understanding the linear dynamics of vehicles at various trim conditions control systems can be easily developed.
 
