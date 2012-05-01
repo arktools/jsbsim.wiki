@@ -29,6 +29,8 @@ Set +universal and +framework as default variants.
 
 Using macports (download the latest if you don't have it):
 
+If you didn't set your variants for macports above, be sure to add +universal and +framework on the end of the port install command.
+
 ``` console
 sudo port install tcl tk qt4-mac-devel OpenSceneGraph-devel +univeral +framework
 ```
