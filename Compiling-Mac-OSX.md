@@ -13,17 +13,24 @@ universal_arches = i386 ppc x86_64
 binpath = /opt/local/bin:/opt/local/sbin:/bin:/sbin:/usr/bin:/usr/sbin
 ```
 
-## Install dependencies
+## Edit macports variants file 
 
-Grab a newer gcc compiler first:
+This will modify your variants so by default they are universal and use frameworks.
 
-    sudo port install gcc44 +universal
+    vi /opt/local/etc/macports/variants.conf
 
-Then install dependencies:
+Set +universal and +framework as default variants.
 
-``` console
-    sudo port install qt4-mac-devel +universal
-    sudo port install libsdl-devel +universal
+``` shell
++universal +framework
 ```
 
-Download and install the latest openscenegraph from source, build statically.
+## Install dependencies
+
+Using macports (download the latest if you don't have it):
+
+``` console
+sudo port install tcl tk qt4-mac-devel OpenSceneGraph-devel +univeral +framework
+```
+
+The OpenSceneGraph-devel build will fail due to some corrupt dependencies, but it gets what is needed for the source build, so now download the latest OpenSceneGraph source and build it. Make sure to set the flags to build statically.
