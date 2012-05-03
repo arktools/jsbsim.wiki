@@ -1,6 +1,14 @@
+# Compiling : Mac OSX
+
 ## Install macports
 
 http://www.macports.org/
+
+## Fix port files
+
+### Fix libvpx Portfile to force darwin9 for ppc build
+
+### Fix libmng config.in file to remove outdated automake function call
 
 ## Edit macports config 
 
