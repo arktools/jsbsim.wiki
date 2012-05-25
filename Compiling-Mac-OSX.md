@@ -1,6 +1,6 @@
 # Compiling : Mac OSX
 
-If you need PPC support, see the Universal instructions below before starting. 
+**Note:** If you need PPC support, see the Universal instructions below before starting. 
 
 ## Install Macports
 
@@ -12,7 +12,7 @@ Set up Macports to automatically install framework variants.
 
     sudo vi /opt/local/etc/macports/variants.conf
 
-Add the following line to this file (Esc :wq to write and quit): 
+Add the following line to this file (`ESC :wq` to write and quit): 
 
 ``` shell
 +universal
@@ -26,16 +26,17 @@ Add the following line to this file (Esc :wq to write and quit):
 
 ## Install dependencies
 
-Using macports (download the latest if you don't have it):
+### Macports
 
-If you didn't set your variants for macports above, be sure to add +universal and +framework on the end of the port install command.
+If you didn't set your variants for macports above, be sure to add +framework on the end of the port install command.
 
 ``` console
-sudo port install tcl tk qt4-mac-devel OpenSceneGraph-devel +univeral +framework
+sudo port install tcl tk qt4-mac-devel OpenSceneGraph-devel +framework
 ```
 
-The OpenSceneGraph-devel build will fail due to some corrupt dependencies, but it gets what is needed for the source build, so now download the latest OpenSceneGraph source and build it. Make sure to set the flags to build statically.
+### OpenSceneGraph
 
+The OpenSceneGraph-devel build will fail due to some corrupt dependencies, but it gets what is needed for the source build. Download the latest OpenSceneGraph source and build it. Make sure to set the flags to build statically.
 
 
 # Universal
