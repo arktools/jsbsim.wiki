@@ -1,6 +1,6 @@
 Visit the Downloads page for packages on various operating systems.
 
-https://github.com/jgoppert/jsbsim/downloads
+https://github.com/arktools/jsbsim/downloads
 
 Or on the jsbsim github homepage:
 
